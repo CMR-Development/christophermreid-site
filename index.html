@@ -130,17 +130,58 @@ a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #7FA6
 </div>
 
 <!-- ============================================================
-     SIGNUP FORM — REPLACE THE <form> BELOW WITH YOUR EMAIL SERVICE'S
-     EMBED CODE (MailerLite: Forms > Embedded forms > Copy HTML),
-     or set the form action to your service's subscribe URL.
-     See LAUNCH-GUIDE.md, step 3.
+     SIGNUP FORM — MailerLite embedded form 49635845 (group: Checklist subscribers).
+     Markup and scripts are from MailerLite's embed code; the styling is the site's own.
+     On success MailerLite redirects to /thanks.html (ml_webform_success_49635845 below).
      ============================================================ -->
-<form id="signup-form" class="col" style="flex:1 1 340px;min-width:0;gap:12px" method="post" action="FORM_ACTION_URL">
-<label for="email" style="font-size:15px;font-weight:600">Email address</label>
-<input id="email" name="fields[email]" type="email" required autocomplete="email" placeholder="you@example.com" style="font:inherit;font-size:17px;padding:14px 16px;border:2px solid #fff;border-radius:6px;background:#fff;color:#0F1F3A;width:100%">
-<button type="submit" class="btn" style="min-height:48px">Send me the checklist</button>
+<style>
+#mlb2-49635845 .ml-form-embedSubmit button.loading{display:none}
+#mlb2-49635845 .ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
+#mlb2-49635845 .ml-form-embedSubmitLoad:after{content:" ";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid #fff;border-color:#fff #fff #fff transparent;animation:mlspin 1.2s linear infinite}
+@keyframes mlspin{to{transform:rotate(360deg)}}
+#mlb2-49635845 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+#mlb2-49635845 .ml-error input{border-color:#F87171!important}
+#mlb2-49635845 .ml-form-recaptcha.ml-error iframe{border:solid 1px #F87171}
+@media(max-width:400px){#mlb2-49635845 .g-recaptcha{transform:scale(.85);transform-origin:0 0}}
+</style>
+<div id="mlb2-49635845" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49635845" style="flex:1 1 340px;min-width:0">
+<div class="ml-form-embedWrapper embedForm">
+<div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+<form class="ml-block-form col" style="gap:12px" action="https://assets.mailerlite.com/jsonp/2853940/forms/206229641515501414/subscribe" data-code="" method="post" target="_blank">
+<div class="ml-form-formContent">
+<div class="ml-form-fieldRow ml-last-item">
+<div class="ml-field-group ml-field-email ml-validate-email ml-validate-required col" style="gap:12px">
+<label for="ml-email" style="font-size:15px;font-weight:600">Email address</label>
+<input id="ml-email" aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="you@example.com" autocomplete="email" style="font:inherit;font-size:17px;padding:14px 16px;border:2px solid #fff;border-radius:6px;background:#fff;color:#0F1F3A;width:100%">
+</div>
+</div>
+</div>
+<div class="ml-form-recaptcha ml-validate-required">
+<script src="https://www.google.com/recaptcha/api.js"></script>
+<div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+</div>
+<input type="hidden" name="ml-submit" value="1">
+<div class="ml-form-embedSubmit">
+<button type="submit" class="primary btn" style="min-height:48px;width:100%">Send me the checklist</button>
+<button disabled="disabled" style="display:none;min-height:48px;width:100%" type="button" class="loading btn"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Loading...</span></button>
+</div>
+<input type="hidden" name="anticsrf" value="true">
 <p style="font-size:14px;color:#D5DDEA">I'll send the checklist and a few short follow-ups, then occasional notes. No spam, and I never share your address. <a href="/privacy.html" style="color:#fff">Privacy</a></p>
 </form>
+</div>
+<div class="ml-form-successBody row-success" style="display:none">
+<div class="ml-form-successContent"><p style="font-weight:600">Thanks! Check your inbox for the checklist.</p></div>
+</div>
+</div>
+</div>
+<script>
+function ml_webform_success_49635845() {
+  try { window.top.location.href = 'https://christophermreid.com/thanks.html'; }
+  catch (e) { window.location.href = 'https://christophermreid.com/thanks.html'; }
+}
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+<script>fetch("https://assets.mailerlite.com/jsonp/2853940/forms/206229641515501414/takel")</script>
 </div>
 </section>
 
